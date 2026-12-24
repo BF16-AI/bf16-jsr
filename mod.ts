@@ -16,6 +16,8 @@ export const MODEL_DEEPSEEK_V41_FLASH_1017_EXL3 = "deepseek/deepseek-v4.1-flash-
 export const MODEL_QWEN4_35B = "qwen/qwen4-35b-a3b-uncensored";
 export const MODEL_GLM_53_FLASH = "zai-org/glm-5.3-flash-uncensored";
 export const MODEL_GLM_53 = "zai-org/glm-5.3-uncensored";
+/** Text and image input; slower output than GLM-5.3. */
+export const MODEL_GLM_54 = "zai-org/glm-5.4-uncensored";
 export const MODEL_KIMI_K31_PRO = "moonshotai/kimi-k3.1-pro-uncensored";
 export const MODEL_AUTO = "bf16/auto";
 
